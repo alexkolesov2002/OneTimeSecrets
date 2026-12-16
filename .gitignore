@@ -1,0 +1,29 @@
+# Build results
+bin/
+obj/
+out/
+publish/
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# Local config / secrets
+appsettings.*.local.json
+*.env
+.env
+
+# Docker data (if someone mounts locally)
+sqlserver-data/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Test results
+TestResults/
+coverage/
+*.trx
